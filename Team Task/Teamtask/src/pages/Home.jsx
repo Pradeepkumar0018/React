@@ -8,20 +8,21 @@ const Home = () => {
   return (
     <>
       <Navbar />
-
       <Banner />
 
-      <div className="p-10">
-        <h1 className="text-4xl font-bold text-center mb-10">
-          Latest News
-        </h1>
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <h1 className="text-5xl font-bold text-center mb-4">📰 Latest News</h1>
+        <p className="text-center text-gray-600 mb-12 text-lg">
+          Stay updated with today's top stories from Technology, Education,
+          Government and Sports.
+        </p>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
           {newsData.map((item) => (
             <NewsCard key={item.id} news={item} />
           ))}
         </div>
-      </div>
+      </section>
 
       <Footer />
     </>

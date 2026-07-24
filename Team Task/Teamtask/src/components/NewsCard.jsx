@@ -1,24 +1,20 @@
 const NewsCard = ({ news }) => {
   return (
-    <div className="bg-white shadow-lg rounded-xl p-5">
-
+    <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
       <img
         src={news.image}
         alt={news.title}
-        className="w-full h-60 object-cover rounded-lg"
+        className="w-full h-64 object-contain bg-gray-100"
       />
 
-      <h2 className="text-2xl font-bold mt-4">
-        {news.title}
-      </h2>
-
-      <p className="text-gray-500 mt-2">
-        {news.date}
-      </p>
-
-      <p className="mt-3 text-justify">
-        {news.description}
-      </p>
+      <div className="p-5">
+        <p className="text-gray-500 text-sm">{news.date}</p>
+        <h2 className="text-2xl font-bold mt-2 mb-3">{news.title}</h2>
+        <p className="text-gray-700 leading-7">{news.description}</p>
+        <button className="mt-5 bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition">
+          Read More
+        </button>
+      </div>
     </div>
   );
 };
